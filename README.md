@@ -56,6 +56,6 @@ java BankManagementSystem
 
 👨‍💻 Author
 
-Sourav Poojary
+Sowrav Poojary
 
 Java Developer | Computer Science Student
