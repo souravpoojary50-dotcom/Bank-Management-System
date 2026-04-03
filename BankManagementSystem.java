@@ -48,6 +48,52 @@ public class BankManagementSystem {
         System.out.println("6.Exit");
         System.out.println("Enter Choice:");
         int choice=sc.nextInt();
+        switch (choice) {
+            case 1:
+                System.out.println("Enter Account Number:");
+                int accNo= sc.nextInt();
+                sc.nextLine();
+                System.out.println("Enter Name:");
+                String name=sc.nextLine();
+                System.out.print("Enter Initial Balance: ");
+                double balance=sc.nextDouble();
+                accounts.add(new BankAccount(accNo, name, balance));
+                System.out.println("Account Created!");
+                break;
+            case 2:
+                System.out.println("Enter Account Number: ");    
+                int accDep=sc.nextInt();
+                for(BankAccount acc: accounts){
+                    if(acc.accountNumber==accDep){
+                        System.out.println("Enter Amount: ");
+                        double amt=sc.nextDouble();
+                        acc.deposit(amt);
+                        System.out.println("Deposited Successfully");
+                    }
+                }
+                break;
+            case 3:
+                System.out.println("Enter Account Number: ");           
+                int accWith=sc.nextInt();
+                for(BankAccount acc: accounts){
+                    if(acc.accountNumber==accWith){
+                        System.out.println("Enter Amount: ");
+                        double amt=sc.nextDouble();
+                        acc.withdraw(amt);
+                    }
+                }
+                break;
+            case 4:
+                System.out.println("Enter Account Number: ");    
+                int accBal=sc.nextInt();
+                for(BankAccount acc: accounts){
+                    if(acc.accountNumber==accBal){
+                        
+                    }
+                }
+            default:
+                break;
+        }
         
     }
   }
